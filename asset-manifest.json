@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/bankingapp/static/css/main.c1f4fc99.css",
+    "main.js": "/bankingapp/static/js/main.5a7df849.js",
+    "static/js/453.ab07c0dd.chunk.js": "/bankingapp/static/js/453.ab07c0dd.chunk.js",
+    "static/media/1.jpg": "/bankingapp/static/media/1.19e052f70e5af1542215.jpg",
+    "index.html": "/bankingapp/index.html",
+    "main.c1f4fc99.css.map": "/bankingapp/static/css/main.c1f4fc99.css.map",
+    "main.5a7df849.js.map": "/bankingapp/static/js/main.5a7df849.js.map",
+    "453.ab07c0dd.chunk.js.map": "/bankingapp/static/js/453.ab07c0dd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c1f4fc99.css",
+    "static/js/main.5a7df849.js"
+  ]
+}
