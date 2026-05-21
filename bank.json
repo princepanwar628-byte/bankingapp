@@ -1,0 +1,237 @@
+{
+  "account": [
+    {
+      "acno": "SBI101",
+      "pin": 1234,
+      "name": "Suraj",
+      "fname": " mr",
+      "email": "suraj@gmail.com",
+      "phone": "897877885",
+      "gender": "male",
+      "country": "India",
+      "state": "Uk",
+      "city": "Dehradun",
+      "amount": 27902,
+      "id": "1JvbhZ6Le4c"
+    },
+    {
+      "acno": "SBI102",
+      "pin": 5678,
+      "name": "A",
+      "fname": "Mr",
+      "email": "abc@gmail.cm",
+      "phone": "394939",
+      "gender": "Mak",
+      "country": "India",
+      "state": "UK",
+      "city": "Dehadun",
+      "amount": 11122,
+      "id": "j-1O8hNrGoM"
+    },
+    {
+      "acno": "SBI103",
+      "pin": 7890,
+      "name": "Lxmi",
+      "fname": "bhag",
+      "email": "lxi123@gmail.com",
+      "phone": "6787867896",
+      "gender": "Female",
+      "country": "India",
+      "state": "Uk",
+      "city": "Khalsi",
+      "amount": "323131",
+      "id": "YZ3GdyhZ_Nc"
+    },
+    {
+      "acno": "SBI104",
+      "pin": "1234",
+      "name": "Rouf",
+      "fname": "aleem",
+      "email": "aleem123@gmail.com",
+      "phone": "123456789",
+      "gender": "male",
+      "country": "india",
+      "state": "uk",
+      "city": "dehradun",
+      "amount": "10000",
+      "id": "VXra0Y4KnKQ"
+    }
+  ],
+  "mytrans": [
+    {
+      "acno": "SBI101",
+      "amount": "1000",
+      "date": "4/1/2026",
+      "des": "withdraw",
+      "id": "kJcOAlyFmkc"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "1000",
+      "date": "4/1/2026",
+      "des": "withdraw",
+      "id": "j6tY6ZxBdqA"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "1000",
+      "date": "4/1/2026",
+      "des": "withdraw",
+      "id": "Nn1jD6HhYYs"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "1000",
+      "date": "4/1/2026",
+      "des": "withdraw",
+      "id": "wmwkp6mSLyQ"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "1000",
+      "date": "4/1/2026",
+      "des": "withdraw",
+      "id": "0v9ziOcCKD0"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "1000",
+      "date": "4/1/2026",
+      "des": "withdraw",
+      "id": "ohQTKz6BkuA"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "1000",
+      "date": "4/1/2026",
+      "des": "withdraw",
+      "id": "QXkhaJ96Xjw"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "5000",
+      "date": "4/1/2026",
+      "des": "deposit",
+      "id": "0fDs03zj3y4"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "5000",
+      "date": "4/1/2026",
+      "des": "deposit",
+      "id": "epEffe1X3F4"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "5000",
+      "date": "4/1/2026",
+      "des": "deposit",
+      "id": "IBaZCpbAh2o"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "5000",
+      "date": "4/1/2026",
+      "des": "deposit",
+      "id": "-9Ki0jPnm-s"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "5000",
+      "date": "4/1/2026",
+      "des": "deposit",
+      "id": "x5xSR63xgho"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "3000",
+      "date": "4/1/2026",
+      "des": "Transer",
+      "id": "1jJsXXqGcwI"
+    },
+    {
+      "acno": "SBI102",
+      "amount": "3000",
+      "date": "4/1/2026",
+      "des": "Recive",
+      "id": "5CthrGkQ00Q"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "3000",
+      "date": "4/1/2026",
+      "des": "Transer",
+      "id": "AHuGafRkKn0"
+    },
+    {
+      "acno": "SBI102",
+      "amount": "3000",
+      "date": "4/1/2026",
+      "des": "Recive",
+      "id": "4XkXWzOwaMw"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "100",
+      "date": "4/2/2026",
+      "des": "withdraw",
+      "id": "7S8ks9URrPY"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "100",
+      "date": "4/2/2026",
+      "des": "deposit",
+      "id": "Osm3cfZu6hY"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "122",
+      "date": "4/2/2026",
+      "des": "Transer",
+      "id": "oApILxRktsw"
+    },
+    {
+      "acno": "SBI102",
+      "amount": "122",
+      "date": "4/2/2026",
+      "des": "Recive",
+      "id": "lfN8GMDKnX4"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "12",
+      "date": "4/2/2026",
+      "des": "deposit",
+      "id": "A2XuaMJf7CE"
+    },
+    {
+      "acno": "SBI101",
+      "amount": "12",
+      "date": "4/2/2026",
+      "des": "deposit",
+      "id": "KEwk9ULJFjU"
+    },
+    {
+      "amount": "5000",
+      "date": "21/05/2026",
+      "des": "deposit",
+      "id": "4zig6rdUX4g"
+    },
+    {
+      "acno": "SBI102",
+      "amount": 3000,
+      "date": "21/05/2026",
+      "des": "withdraw",
+      "id": "2ncLYV4iiKk"
+    }
+  ],
+  "uinfo": [
+    {
+      "acno": "SBI102",
+      "name": "A",
+      "id": "-fer7LR8v54"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
